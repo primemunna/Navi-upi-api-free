@@ -1,0 +1,22 @@
+{
+  "name": "navi-upi-api",
+  "version": "1.0.0",
+  "description": "Production-ready URL-based REST API gateway for Navi UPI built on Node.js and Vercel Serverless Functions.",
+  "main": "api/v1/check-status.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "navi-upi",
+    "upi",
+    "rest-api",
+    "vercel",
+    "serverless",
+    "nodejs"
+  ],
+  "license": "MIT"
+}
